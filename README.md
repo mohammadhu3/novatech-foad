@@ -1,5 +1,4 @@
-# FOAD 06/02 – Base de données & CRUD  
-## Projet NovaTech
+ ## Projet NovaTech
 
 ## Contexte
 Le site vitrine **NovaTech** évolue.  
