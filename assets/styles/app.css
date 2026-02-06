@@ -55,3 +55,28 @@ footer {
     background-color: #eee;
     font-size: 0.9rem;
 }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #eee;
+}
+
+a {
+    margin-right: 8px;
+}
+
+button {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+}
